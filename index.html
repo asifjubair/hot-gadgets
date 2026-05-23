@@ -8,9 +8,231 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!---------- navbar-section  --------->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary container">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#home"><img id="home" class="w-50" src="hot-gadgets/logo.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <span class="navbar-text">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#product">Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about-us">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact-us">Contact Us</a>
+                    </li>
+                </ul>
+            </span>
+        </div>
+    </nav>
+   <!------------------------- Carousel-section --------------->
+   <div id="carouselExampleIndicators" class="carousel slide container">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active line" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h3>Mackbook Pro</h3>
+                        <p class="description">To create exactly two lines of text within a single paragraph (without starting a new block of text),</p>
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                    <div class="col-md-1">
+                        <img src="hot-gadgets/bg-1.png" alt="">
+                    </div>
+                    <div class="col-md-5">
+                        <img src="hot-gadgets/banner-products/product-1.png" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h3>Amazon Alexa</h3>
+                        <p class="description">a software application that uses machine learning and natural language processing to understand your commands, automate routine tasks, and provide information</p>
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                    <div class="col-md-1">
+                        <img src="hot-gadgets/bg-1.png" alt="">
+                    </div>
+                    <div class="col-md-5">
+                        <img src="hot-gadgets/banner-products/slider-1.png" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h3>JBL Speakers</h3>
+                        <p class="description">JBL speakers deliver legendary, room-filling sound with deep bass and crystal-clear high frequencies. Built for ultimate portability and durability</p>
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                    <div class="col-md-1">
+                        <img src="hot-gadgets/bg-1.png" alt="">
+                    </div>
+                    <div class="col-md-5">
+                        <img src="hot-gadgets/banner-products/slider-3.png" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-------- smartphone-section --------------->
+
+    <div class="container">
+        <div class=" d-flex justify-content-between text-head" >
+            <h3>Smartphone</h3>
+            <h6 class="see-all">See All</h6>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 align-items-center">
+                    <img src="hot-gadgets/phone/phone-1.png" class="card-img-top w-75" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Infinix hot 10</h5>
+                        <p class="card-text description">This card has supporting text below as a natural lead-in to additional content.</p>
+                        <h5>$200</h5>
+                    </div>
+                    <div class="card-footer">
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 align-items-center">
+                    <img src="hot-gadgets/phone/phone-2.png" class="card-img-top w-75" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title ">iPhone 11 Pro</h5>
+                        <p class="card-text description">This card has supporting text below as a natural lead-in to additional content.</p>
+                        <h5>$200</h5>
+                    </div>
+                    <div class="card-footer">
+                        <button class="bg-button ">Buy Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 align-items-center">
+                    <img src="hot-gadgets/phone/phone-3.png" class="card-img-top w-75" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Samsung Galaxy Note 10+</h5>
+                        <p class="card-text description">This card has supporting text below as a natural lead-in to additional content.</p>
+                        <h5>$200</h5>
+                    </div>
+                    <div class="card-footer">
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!------------------- laptop section  ------------------------------>
     
+    <div class="container section-2"> 
+        <div class=" d-flex justify-content-between text-head" >
+            <h3>Laptop</h3>
+            <h6 class="see-all">See All</h6>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 align-items-center">
+                    <img src="hot-gadgets/laptop/product-1.png" class="card-img-top w-75" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Asus VivoBook</h5>
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                        <h5>$200</h5>
+                    </div>
+                    <div class="card-footer">
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 align-items-center">
+                    <img src="hot-gadgets/laptop/product-2.png" class="card-img-top w-75" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Razer Blade 15</h5>
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                        <h5>$200</h5>
+                    </div>
+                    <div class="card-footer">
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 align-items-center">
+                    <img src="hot-gadgets/laptop/product-3.png" class="card-img-top w-75" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Ximomi Mi Notebook Pro</h5>
+                        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+                        <h5>$200</h5>
+                    </div>
+                    <div class="card-footer">
+                        <button class="bg-button">Buy Now →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <!-------------------- categories-section ---------------------->
 
+    <div class="container box-1 align-items-center">
+        <div class="d-flex justify-content-center header">
+            <h3 class="">Categories</h3>
+        </div>
+        <div class="row">
+            <div class="col-md-4 box-2 box ">
+                <div class="shadow">
+                    <img src="hot-gadgets/Categories/bag.png" alt="">
+                </div>
+                
+            </div> 
+            <div class="col-md-2 al">
+                <div class="shadow">
+                    <img src="hot-gadgets/Categories/perfume.png" alt="">
+                    
+                </div>
+                <div class="shadow">
+                    <img src="hot-gadgets/Categories/shoe.png" alt="">
+                </div>
+                <!-- <div class="main-row ">
+                    <div class="row">
+                    <img src="hot-gadgets/Categories/perfume.png" class="w-50" alt="">
+                </div>
+                <div class="row ">
+                    <img src="hot-gadgets/Categories/shoe.png" class="w-50" alt="">
+                </div>
+                </div> -->
+            </div>
+            <div class="col-md-6 box-4 box">
+                <img src="hot-gadgets/Categories/pale-order.png" class="img-6" alt="">
+            </div>
+        </div>
+        
+    </div>
 
  <!--------------------- javascript for carosol ---------------------->
 
